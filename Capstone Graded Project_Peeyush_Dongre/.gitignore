@@ -1,3 +1,9 @@
+# Generated processed data
+data/processed/
+
+# Generated logs/model files/FAISS vector stores
+outputs/
+
 # Python
 __pycache__/
 *.py[cod]
