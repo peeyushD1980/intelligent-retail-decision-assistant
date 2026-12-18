@@ -14,3 +14,4 @@ langgraph==1.2.11
 faiss-cpu==1.15.0
 openai==2.54.0
 python-dotenv
+pytest
